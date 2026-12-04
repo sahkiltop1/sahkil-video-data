@@ -13,45 +13,15 @@
       "title": "ツꕶαዙᏦᵢᏞ☯『PC』",
       "content": "Welcome to Love Stream"
     },
-    {
-      "type": "video",
-      "title": "Video Banner",
-      "url": ""
-    }
   ],
   "imageRootFolderUrl": "https://drive.google.com/drive/folders/1WuYVolALob-fy2agYNmu9ngtqyM5gXQT",
   "music_folder_url": "https://drive.google.com/drive/folders/1bvmbUmPDT5VY3PsWUXFhwcLayjkR_jdQ?usp=drive_link",
+   "adultRootFolderUrl": "https://drive.google.com/drive/folders/1p8z8SPDqjDMb0edkKfgzsx6kImr_uNUE?usp=sharing"
   "videoSection": true,
   "adultSection": true,
-  {
-  "adultRootFolderUrl": "https://drive.google.com/drive/folders/1p8z8SPDqjDMb0edkKfgzsx6kImr_uNUE?usp=sharing"
-}
+  
 
   "localUrl": "http://192.168.1.103:8080",
   "publicUrl": "https://waiting-famous-occupation-genesis.trycloudflare.com",
 
-  
-  "videoFolders": [
-    {
-      "category": "Songs",
-      "folderUrl": "https://drive.google.com/drive/folders/1ANhAS7xIGL6V_CPnOmFMh5wT3k9omvaZ",
-      "enabled": true
-    },
-    {
-      "category": "Aura",
-      "folderUrl": "https://drive.google.com/drive/folders/1ANhAS7xIGL6V_CPnOmFMh5wT3k9omvaZ",
-      "enabled": true
-    },
-    {
-      "category": "bangla",
-      "folderUrl": "https://drive.google.com/drive/folders/1BRMQ55da3hoFa_4YQa4_26krmNCW9rhw?usp=sharing",
-      "enabled": true
-    },
-    {
-      "category": "🔥TIKTOK ",
-      "folderUrl": "https://drive.google.com/drive/folders/1jMa5uZHdWYKNe0kXkU4rLiFI50c_UJWC?usp=sharing",
-      "enabled": true
-    }
-  ],
-  "apkUrl": "https://drive.google.com/drive/folders/1KZiDC3Bu-tZUnGHy82qXKym3gDDE4PiH?usp=sharing"
 }
