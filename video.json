@@ -23,7 +23,9 @@
   "music_folder_url": "https://drive.google.com/drive/folders/1bvmbUmPDT5VY3PsWUXFhwcLayjkR_jdQ?usp=drive_link",
   "videoSection": true,
   "adultSection": true,
-  "adultRootFolderUrl": "https://drive.google.com/drive/folders/1p8z8SPDqjDMb0edkKfgzsx6kImr_uNUE?usp=sharing",
+  {
+  "adultRootFolderUrl": "https://drive.google.com/drive/folders/1p8z8SPDqjDMb0edkKfgzsx6kImr_uNUE?usp=sharing"
+}
 
   "localUrl": "http://192.168.1.103:8080",
   "publicUrl": "https://waiting-famous-occupation-genesis.trycloudflare.com",
