@@ -1,12 +1,12 @@
 
 {
   "password": "1",
-  "bannerUrl": "",
+  "bannerUrl": "https://drive.google.com/file/d/1QeDRsoUvWZnbNMJqVjgEqSe6_tNbjP8O/view?usp=sharing",
   "banners": [
     {  "type": "image",
       "title": "Image Banner",
       "url": "https://drive.google.com/file/d/1QeDRsoUvWZnbNMJqVjgEqSe6_tNbjP8O/view?usp=sharing"  },
-      { "type": "text",
+      { "type": "SAHEB",
       "title": "ツꕶαዙᏦᵢᏞ☯『PC』",
       "content": "Welcome to Love Stream" },
     ],
