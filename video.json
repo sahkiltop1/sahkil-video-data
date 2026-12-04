@@ -1,24 +1,23 @@
-
 {
   "password": "1",
   "bannerUrl": "https://drive.google.com/file/d/1QeDRsoUvWZnbNMJqVjgEqSe6_tNbjP8O/view?usp=sharing",
   "banners": [
-    {  "type": "image",
+    {
+      "type": "image",
       "title": "Image Banner",
-      "url": "https://drive.google.com/file/d/1QeDRsoUvWZnbNMJqVjgEqSe6_tNbjP8O/view?usp=sharing"  },
-      { "type": "SAHEB",
+      "url": "https://drive.google.com/file/d/1QeDRsoUvWZnbNMJqVjgEqSe6_tNbjP8O/view?usp=sharing"
+    },
+    {
+      "type": "SAHEB",
       "title": "ツꕶαዙᏦᵢᏞ☯『PC』",
-      "content": "Welcome to Love Stream" },
-    ],
-  
+      "content": "Welcome to Love Stream"
+    }
+  ],
   "imageRootFolderUrl": "https://drive.google.com/drive/folders/1WuYVolALob-fy2agYNmu9ngtqyM5gXQT",
   "music_folder_url": "https://drive.google.com/drive/folders/1bvmbUmPDT5VY3PsWUXFhwcLayjkR_jdQ?usp=drive_link",
-  "adultRootFolderUrl": "https://drive.google.com/drive/folders/1p8z8SPDqjDMb0edkKfgzsx6kImr_uNUE?usp=sharing"
+  "adultRootFolderUrl": "https://drive.google.com/drive/folders/1p8z8SPDqjDMb0edkKfgzsx6kImr_uNUE?usp=sharing",
   "videoSection": true,
   "adultSection": true,
-  
-
   "localUrl": "http://192.168.1.108:8080",
-  "publicUrl": "https://waiting-famous-occupation-genesis.trycloudflare.com",
-
+  "publicUrl": "https://waiting-famous-occupation-genesis.trycloudflare.com"
 }
