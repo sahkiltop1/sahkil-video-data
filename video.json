@@ -20,6 +20,6 @@
   "adultRootFolderUrl": "https://drive.google.com/drive/folders/1p8z8SPDqjDMb0edkKfgzsx6kImr_uNUE?usp=sharing",
   "videoSection": true,
   "adultSection": true,
-  "localUrl": "http://192.168.1.102:8080",
+  "localUrl": "http://192.168.1.100:8080",
   "publicUrl": "https://nightlife-deviant-pope-organizations.trycloudflare.com"
 }
